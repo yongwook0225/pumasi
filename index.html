@@ -409,7 +409,7 @@ form { display: flex; flex-direction: column; gap: 12px; }
     $("dlgTitle").innerHTML = `<small>${niceDate(date)}</small>${name}`;
     $("textLbl").textContent = kind === "meal" ? "먹은 것" : kind === "med" ? "약 이름" : kind === "wc" ? "어떤 상태였나요 (비우고 저장하면 지워져요)" : "내용";
     $("fText").placeholder = kind === "meal" ? "예: 김치찌개, 밥 반 공기" : kind === "med" ? "예: 타이레놀 1정" : kind === "wc" ? "예: 묽음, 딱딱함, 배 아픔" : "예: 오후부터 두통";
-    $("fMemo").placeholder = kind === "meal" ? "예: 먹고 배가 아픔" : "예: 먹고 메스꺼움";
+    $("fMemo").placeholder = "";
     $("medRow").hidden = kind !== "med";
     $("memoField").hidden = kind === "note" || kind === "wc";
     clearForm();
